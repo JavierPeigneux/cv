@@ -11,6 +11,12 @@ Valencia, Spain · Open to remote opportunities
 
 Senior iOS Engineer with 14 years of experience delivering consumer apps and products for international clients. Experienced in modular Swift architectures, SwiftUI/UIKit and GraphQL, with a track record of delivering onboarding, profile and content experiences. Strong focus on maintainable architecture, accessible interfaces and automated testing, working closely with Product and Design from discovery to release.
 
+## Personal project
+
+### Folisona · [View on the App Store](https://apps.apple.com/es/app/folisona/id6835442830)
+
+Built and published an iOS app that reads books aloud and lets listeners return to a passage using its playback timestamp.
+
 ## Experience
 
 ### XING

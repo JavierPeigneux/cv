@@ -10,6 +10,7 @@ SITE = ROOT / "docs"
 
 def inline(text):
     text = escape(text)
+    text = re.sub(r"\[([^\]]+)\]\((https://[^\s)]+)\)", r'<a href="\2">\1</a>', text)
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
 
 

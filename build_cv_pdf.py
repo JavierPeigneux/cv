@@ -242,6 +242,10 @@ def make_pdf():
     add_section("Profile")
     y = paragraph(c, 'Senior iOS Engineer with 14 years of experience delivering consumer apps and products for international clients. Experienced in modular Swift architectures, SwiftUI/UIKit and GraphQL, with a track record of delivering onboarding, profile and content experiences. Strong focus on maintainable architecture, accessible interfaces and automated testing, working closely with Product and Design from discovery to release.', content_x, y, content_w, body) - 22
 
+    add_section("Personal project")
+    y = paragraph(c, 'Folisona · <link href="https://apps.apple.com/es/app/folisona/id6835442830"><u>View on the App Store</u></link>', content_x, y, content_w, role) - 4
+    y = paragraph(c, "Built and published an iOS app that reads books aloud and lets listeners return to a passage using its playback timestamp.", content_x, y, content_w, body) - 22
+
     add_section("Experience")
     add_role("XING", "Valencia, Spain · May 2020 - November 2026", [
         '<b>Profile & onboarding:</b> Built GraphQL-backed flows for documents, data imports, skills and work eligibility, with accessibility and end-to-end test coverage.',

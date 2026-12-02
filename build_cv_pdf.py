@@ -155,7 +155,7 @@ def draw_sidebar_details(c):
         ("APIs & Data", "GraphQL · Apollo · REST"),
         ("Quality", "Swift Testing · XCTest · UI/E2E · accessibility · localization"),
         ("Tools & Backend", "Xcode · Git · CI/CD · Django · Python"),
-        ("AI-assisted Engineering", "Codex · Claude Code<br/>Implementation, refactoring, test generation &amp; documentation"),
+        ("AI-assisted Engineering", "Codex · Claude Code<br/>Reusable agent skills for implementation and testing"),
     ]
     for label, value in skills:
         y -= 5
@@ -222,7 +222,7 @@ def make_pdf():
 
     def add_role(title, dates, bullets, compact=False, team=False):
         nonlocal y
-        y -= 4 if team else 12
+        y -= 4 if team else 8
         indent = 8 if team else 0
         if team:
             y = paragraph(c, title, content_x + indent, y, content_w - indent, team_role) - 2
@@ -232,7 +232,7 @@ def make_pdf():
             y = paragraph(c, dates, content_x, y, content_w, date) - 4
         for item in bullets:
             h_before = y
-            y = paragraph(c, f"• {item}", content_x + indent + 2, y, content_w - indent - 2, bullet) - 5
+            y = paragraph(c, f"• {item}", content_x + indent + 2, y, content_w - indent - 2, bullet) - 3
             if h_before - y > 45:
                 ensure(5)
 
@@ -240,7 +240,7 @@ def make_pdf():
     new_page(page_number)
     y = paragraph(c, "Swift · SwiftUI · UIKit · Objective-C<br/>Modular Architecture · CI/CD · AI-Assisted Development", content_x, y + 7, content_w, ParagraphStyle("focus", fontName="Lato-Bold", fontSize=11, leading=16, textColor=TEXT)) - 22
     add_section("Profile")
-    y = paragraph(c, 'Senior iOS Engineer with 14 years of experience delivering consumer apps and products for international clients. Experienced in modular Swift architectures, SwiftUI/UIKit and GraphQL, with a track record of delivering onboarding, profile and content experiences. Strong focus on maintainable architecture, accessible interfaces and automated testing, working closely with Product and Design from discovery to release.', content_x, y, content_w, body) - 22
+    y = paragraph(c, 'Senior iOS Engineer with 14 years of experience. I work with Product and Design to define requirements and take iOS features through implementation, testing and release. At XING, my work spanned profile, onboarding and the social feed. I also built and published Folisona.', content_x, y, content_w, body) - 22
 
     add_section("Personal project")
     y = paragraph(c, 'Folisona · <link href="https://apps.apple.com/es/app/folisona/id6835442830"><u>View on the App Store</u></link>', content_x, y, content_w, role) - 4
@@ -248,20 +248,20 @@ def make_pdf():
 
     add_section("Experience")
     add_role("XING", "Valencia, Spain · May 2020 - November 2026", [
-        '<b>Profile & onboarding:</b> Built GraphQL-backed flows for documents, data imports, skills and work eligibility, with accessibility and end-to-end test coverage.',
-        '<b>Modular architecture & reusable UI:</b> Delivered features in a modular Swift codebase and improved reusable components, navigation and test infrastructure across the social feed.',
-        "<b>SwiftUI design system:</b> Contributed typography, layout behavior, documentation and examples to XING's SwiftUI design system.",
-        '<b>Testing & localization:</b> Migrated unit tests to Swift Testing and modernized localization with String(localized:); maintained unit, UI and end-to-end coverage.',
-        '<b>Content & notifications:</b> Built stories, comments, sharing, video and premium article experiences; improved the notification center, tracking and accessibility.',
+        'Led requirements definition for selected iOS features with Product and Design. Delivered GraphQL-backed profile and onboarding flows for skills, documents and work eligibility.',
+        'Built accessible LinkedIn profile import on iOS. Tested the onboarding journey end to end by simulating service responses in a web view, without live LinkedIn accounts.',
+        "Removed dependencies from the modular Swift codebase, improved shared feed components and migrated unit tests to Swift Testing.",
+        'Implemented typography and layout behavior for the SwiftUI design system and documented the components for other engineers.',
+        'In 2025, the iOS app recorded zero production crashes attributed to application code and required no emergency hotfixes.',
     ])
     add_role("treeNovum", "Valencia, Spain · January 2019 - May 2020", [
-        "Maintained complex iOS apps for the Swiss Ice Hockey League and Coca-Cola, working with Combine and product/engineering stakeholders.",
+        "Served as the iOS point of contact for the Swiss Ice Hockey League and Coca-Cola apps. Assessed changes with Product and Engineering and took responsibility for implementation and production support.",
     ], compact=True)
     add_role("Navilo Mobile S.L.", "Valencia, Spain · September 2015 - December 2018", [
-        "Delivered apps for international clients, including glucose-monitoring products and a BMW catalogue with complex interfaces and animations.",
-        "Worked with Django/Python backends and AWS services alongside mobile development.",
+        "Led iOS delivery for an interactive BMW catalogue, translating the design into custom interfaces and animations.",
+        "Delivered glucose-monitoring apps for international clients. Worked across native iOS, Django backends and AWS services.",
     ], compact=True)
-    add_role("CatalogPlayer", "Valencia, Spain · October 2014 - September 2015", ["Developed and maintained iOS product features through implementation and delivery."], compact=True)
+    add_role("CatalogPlayer", "Valencia, Spain · October 2014 - September 2015", ["Owned iOS delivery for selected CatalogPlayer features, from choosing the implementation approach to shipping and maintaining them in production."], compact=True)
     add_role("Imagina group", "Valencia, Spain · October 2012 - August 2014", ["Built apps from concept to delivery, including Timp and sponsored city guides for more than 20 cities."], compact=True)
 
     ensure(0)

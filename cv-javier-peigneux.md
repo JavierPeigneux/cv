@@ -9,7 +9,7 @@ Valencia, Spain · Open to remote opportunities
 
 ## Profile
 
-Senior iOS Engineer with 14 years of experience delivering consumer apps and products for international clients. Experienced in modular Swift architectures, SwiftUI/UIKit and GraphQL, with a track record of delivering onboarding, profile and content experiences. Strong focus on maintainable architecture, accessible interfaces and automated testing, working closely with Product and Design from discovery to release.
+Senior iOS Engineer with 14 years of experience. I work with Product and Design to define requirements and take iOS features through implementation, testing and release. At XING, my work spanned profile, onboarding and the social feed. I also built and published Folisona.
 
 ## Personal project
 
@@ -23,30 +23,30 @@ Built and published an iOS app that reads books aloud and lets listeners return 
 
 Valencia, Spain · May 2020 - November 2026
 
-- **Profile & onboarding:** Built GraphQL-backed flows for documents, data imports, skills and work eligibility, with accessibility and end-to-end test coverage.
-- **Modular architecture & reusable UI:** Delivered features in a modular Swift codebase and improved reusable components, navigation and test infrastructure across the social feed.
-- **SwiftUI design system:** Contributed typography, layout behavior, documentation and examples to XING's SwiftUI design system.
-- **Testing & localization:** Migrated unit tests to Swift Testing and modernized localization with String(localized:); maintained unit, UI and end-to-end coverage.
-- **Content & notifications:** Built stories, comments, sharing, video and premium article experiences; improved the notification center, tracking and accessibility.
+- Led requirements definition for selected iOS features with Product and Design. Delivered GraphQL-backed profile and onboarding flows for skills, documents and work eligibility.
+- Built accessible LinkedIn profile import on iOS. Tested the onboarding journey end to end by simulating service responses in a web view, without live LinkedIn accounts.
+- Removed dependencies from the modular Swift codebase, improved shared feed components and migrated unit tests to Swift Testing.
+- Implemented typography and layout behavior for the SwiftUI design system and documented the components for other engineers.
+- In 2025, the iOS app recorded zero production crashes attributed to application code and required no emergency hotfixes.
 
 ### treeNovum
 
 Valencia, Spain · January 2019 - May 2020
 
-- Maintained complex iOS apps for the Swiss Ice Hockey League and Coca-Cola, working with Combine and product/engineering stakeholders.
+- Served as the iOS point of contact for the Swiss Ice Hockey League and Coca-Cola apps. Assessed changes with Product and Engineering and took responsibility for implementation and production support.
 
 ### Navilo Mobile S.L.
 
 Valencia, Spain · September 2015 - December 2018
 
-- Delivered apps for international clients, including glucose-monitoring products and a BMW catalogue with complex interfaces and animations.
-- Worked with Django/Python backends and AWS services alongside mobile development.
+- Led iOS delivery for an interactive BMW catalogue, translating the design into custom interfaces and animations.
+- Delivered glucose-monitoring apps for international clients. Worked across native iOS, Django backends and AWS services.
 
 ### CatalogPlayer
 
 Valencia, Spain · October 2014 - September 2015
 
-- Developed and maintained iOS product features through implementation and delivery.
+- Owned iOS delivery for selected CatalogPlayer features, from choosing the implementation approach to shipping and maintaining them in production.
 
 ### Imagina group
 
@@ -61,7 +61,7 @@ Valencia, Spain · October 2012 - August 2014
 - **APIs & Data:** GraphQL · Apollo · REST
 - **Quality:** Swift Testing · XCTest · UI/E2E · accessibility · localization
 - **Tools & Backend:** Xcode · Git · CI/CD · Django · Python
-- **AI-assisted Engineering:** Codex · Claude Code. Implementation, refactoring, test generation & documentation
+- **AI-assisted Engineering:** Codex · Claude Code · Reusable agent skills for implementation and testing
 
 ## Education
 

@@ -240,7 +240,7 @@ def make_pdf():
     new_page(page_number)
     y = paragraph(c, "Swift · SwiftUI · UIKit · Objective-C<br/>Modular Architecture · CI/CD · AI-Assisted Development", content_x, y + 7, content_w, ParagraphStyle("focus", fontName="Lato-Bold", fontSize=11, leading=16, textColor=TEXT)) - 22
     add_section("Profile")
-    y = paragraph(c, 'Senior iOS Engineer with 14 years of experience. I work with Product and Design to define requirements and take iOS features through implementation, testing and release. At XING, my work spanned profile, onboarding and the social feed. I also built and published Folisona.', content_x, y, content_w, body) - 22
+    y = paragraph(c, 'Senior iOS Engineer with 14 years of experience building consumer apps. At XING, I shaped how members update their profile skills and built the LinkedIn import flow for onboarding. I bring the same hands-on approach to client work, from defining requirements directly with international clients to leading iOS delivery for BMW’s interactive catalogue.', content_x, y, content_w, body) - 22
 
     add_section("Personal project")
     y = paragraph(c, 'Folisona · <link href="https://apps.apple.com/es/app/folisona/id6835442830"><u>View on the App Store</u></link>', content_x, y, content_w, role) - 4
@@ -248,18 +248,19 @@ def make_pdf():
 
     add_section("Experience")
     add_role("XING", "Valencia, Spain · May 2020 - November 2026", [
-        'Led requirements definition for selected iOS features with Product and Design. Delivered GraphQL-backed profile and onboarding flows for skills, documents and work eligibility.',
+        'Led requirements definition with Product and Design for how XING members update skills on their iOS profiles. Built the flow in Swift with GraphQL and delivered related flows for documents and work eligibility.',
         'Built accessible LinkedIn profile import on iOS. Tested the onboarding journey end to end by simulating service responses in a web view, without live LinkedIn accounts.',
         "Removed dependencies from the modular Swift codebase, improved shared feed components and migrated unit tests to Swift Testing.",
         'Implemented typography and layout behavior for the SwiftUI design system and documented the components for other engineers.',
-        'In 2025, the iOS app recorded zero production crashes attributed to application code and required no emergency hotfixes.',
     ])
     add_role("treeNovum", "Valencia, Spain · January 2019 - May 2020", [
         "Served as the iOS point of contact for the Swiss Ice Hockey League and Coca-Cola apps. Assessed changes with Product and Engineering and took responsibility for implementation and production support.",
     ], compact=True)
     add_role("Navilo Mobile S.L.", "Valencia, Spain · September 2015 - December 2018", [
         "Led iOS delivery for an interactive BMW catalogue, translating the design into custom interfaces and animations.",
-        "Delivered glucose-monitoring apps for international clients. Worked across native iOS, Django backends and AWS services.",
+        "Led and delivered the iOS implementation of a glucose-monitoring app.",
+        "Served as the main iOS contact for international clients, working directly with them to define requirements for their apps.",
+        "Worked across native iOS, Django backends and AWS services.",
     ], compact=True)
     add_role("CatalogPlayer", "Valencia, Spain · October 2014 - September 2015", ["Owned iOS delivery for selected CatalogPlayer features, from choosing the implementation approach to shipping and maintaining them in production."], compact=True)
     add_role("Imagina group", "Valencia, Spain · October 2012 - August 2014", ["Built apps from concept to delivery, including Timp and sponsored city guides for more than 20 cities."], compact=True)

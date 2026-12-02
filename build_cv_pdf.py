@@ -240,7 +240,7 @@ def make_pdf():
     new_page(page_number)
     y = paragraph(c, "Swift · SwiftUI · UIKit · Objective-C<br/>Modular Architecture · CI/CD · AI-Assisted Development", content_x, y + 7, content_w, ParagraphStyle("focus", fontName="Lato-Bold", fontSize=11, leading=16, textColor=TEXT)) - 22
     add_section("Profile")
-    y = paragraph(c, 'Senior iOS Engineer with 14 years of experience building consumer apps. At XING, I worked with Product and Design to define how members update their skills, then built the feature in Swift. I also built the LinkedIn profile import for onboarding. In client projects, I served as the iOS point of contact and worked directly with clients to define what their apps needed to do.', content_x, y, content_w, body) - 22
+    y = paragraph(c, 'Senior iOS engineer with 14 years of experience. International clients have turned to me to help define their apps, and product teams have relied on me to take features from requirements through release. At XING, I led requirements discussions with Product and Design and built profile and onboarding features in Swift using GraphQL. I care about what happens after a feature ships, from the accessibility of the interface to how easily the next engineer can test and change the code.', content_x, y, content_w, body) - 22
 
     add_section("Personal project")
     y = paragraph(c, 'Folisona · <link href="https://apps.apple.com/es/app/folisona/id6835442830"><u>View on the App Store</u></link>', content_x, y, content_w, role) - 4
